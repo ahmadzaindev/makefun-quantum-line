@@ -10,6 +10,7 @@ strangeness, then nothing left in the line that the joke does not need.
 import os
 
 CANDIDATES = [
+    "A quantum computer does not guess wrong; it explores every wrong answer in parallel and decoheres into confidence.",
     "I am a quantum computer: I have considered every answer, and "
     "the one I am most confident about is that I need you to stop "
     "looking at me.",
@@ -35,6 +36,7 @@ SUBJECT = ("quantum", "qubit", "superposition", "entanglement",
            "schrodinger", "decoherence", "collapsed", "measured")
 # A voice curious about its own strangeness, not lecturing.
 VOICE = ("i am", "my qubits", "i measured", "observe me", "i do not",
+         "collapsed into",
          "my error message")
 # Turns of wit: the line pivots instead of explaining.
 WIT = ("stop looking at me", "answers questions about me", "at scale",
